@@ -1,0 +1,13 @@
+[Unit]
+Description=Flask API Service
+After=network.target
+
+[Service]
+User=www-data
+WorkingDirectory=/workspaces/assignment1/app
+ExecStart=/workspaces/assignment1/venv/bin/python app.py
+Restart=always
+EnvironmentFile=/workspaces/assignment1/.env
+
+[Install]
+WantedBy=multi-user.target

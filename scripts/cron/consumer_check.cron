@@ -1,0 +1,1 @@
+* * * * * /workspaces/assignment1/scripts/health_check.sh | grep 'Consumer FAIL' && systemctl restart consumer.service

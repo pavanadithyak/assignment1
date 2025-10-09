@@ -1,0 +1,8 @@
+Flask
+SQLAlchemy
+pydantic
+kafka-python
+pytest
+python-dotenv
+pymysql
+loguru

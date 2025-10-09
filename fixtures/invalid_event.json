@@ -1,0 +1,16 @@
+{
+  "order_id": 2002,
+  "customer_id": 2,
+  "status": "INVALID_STATUS",
+  "items": [
+    {"sku": "SKU2", "qty": 0, "unit_price": -5.0}
+  ],
+  "payments": [
+    {"amount": -10.0, "method": "card", "status": "PAID", "paid_at": "2025-10-08T10:00:00"}
+  ],
+  "status_history": [
+    {"old_status": null, "new_status": "INVALID_STATUS", "changed_at": "2025-10-08T10:00:00"}
+  ],
+  "created_at": "2025-10-08T10:00:00",
+  "updated_at": "2025-10-08T10:00:00"
+}
